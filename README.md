@@ -27,6 +27,10 @@ The game aims to encourage empathy and reflection by offering a personal perspec
 - **Universal Render Pipeline (URP)**
 - **TextMesh Pro**
 
+## Trailer
+
+[Watch the A Dead End trailer on YouTube](https://youtu.be/L8ncaAfU3jo)
+
 ## Play the Game
 
 The game is available on itch.io:
