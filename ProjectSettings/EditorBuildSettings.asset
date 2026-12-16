@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Menu.unity
+    guid: 389a5a13d318bc54e8a33840492e8e38
+  - enabled: 1
+    path: Assets/Scenes/StarterText.unity
+    guid: 09eae549eb035114b8f781621fc9e031
+  - enabled: 1
+    path: Assets/Scenes/Day1/SleepIntro.unity
+    guid: 361105c11bdb11c45ba9b1ea1de31d71
+  - enabled: 1
+    path: Assets/Scenes/Day1/D1RoomText1.unity
+    guid: e084a12ac92c7804db045108ce7f1bff
+  - enabled: 1
+    path: Assets/Scenes/Day1/D1KitchenText1.unity
+    guid: b6067688e72b6bc498304e82ff640c52
+  - enabled: 1
+    path: Assets/Scenes/Day1/RoomWithoutText.unity
+    guid: d0b57582ddb543642ad049b62758f4f8
+  - enabled: 1
+    path: Assets/Scenes/Day1/KitchenWithoutText.unity
+    guid: f4a44fb9f8b71e540880065e3c96abb7
+  - enabled: 1
+    path: Assets/Scenes/taskCleanDishes.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/Day1/D1KitchenText2.unity
+    guid: e57a950d4b18e25478459f89c3a9a732
+  - enabled: 1
+    path: Assets/Scenes/Day2/D2WakeUp.unity
+    guid: 0ccc062edcb80ce40afa9dc6098c34c4
+  - enabled: 1
+    path: Assets/Scenes/Day2/D2KitchenText.unity
+    guid: faa7f43a80d3a6449aa62c87d47300d5
+  - enabled: 1
+    path: Assets/Scenes/Day2/D2RoomWithoutText.unity
+    guid: 7815cca468f22464a88e15f739d376c1
+  - enabled: 1
+    path: Assets/Scenes/Day2/D2BeforeSleep.unity
+    guid: 37db263e3126ccf4e85913de15292318
+  - enabled: 1
+    path: Assets/Scenes/Day2/D2KitchenWithoutText.unity
+    guid: 1c356610434f4c541b6c4324ff7aba40
+  - enabled: 1
+    path: Assets/Scenes/Day3/D3WakeUp.unity
+    guid: febe80e0b1efd994495ab169ad9b0f70
+  - enabled: 1
+    path: Assets/Scenes/Day3/D3KitchenText.unity
+    guid: ab4a7ae994711ef448924edf5eac8c90
+  - enabled: 1
+    path: Assets/Scenes/Credits.unity
+    guid: b35fce1bbbe815d4189958b7fe9601f5
+  m_configObjects: {}
