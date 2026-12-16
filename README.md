@@ -4,6 +4,18 @@
 
 The game aims to encourage empathy and reflection by offering a personal perspective on experiences related to autism.
 
+## Screenshots
+
+![Title screen](screenshots/title-screen.png)
+
+![Laura's bedroom](screenshots/laura-bedroom.png)
+
+![Washing the dishes](screenshots/washing-dishes.png)
+
+![Kitchen interaction](screenshots/kitchen-interaction.png)
+
+![Kitchen dialogue](screenshots/kitchen-dialogue.png)
+
 ## About the Game
 
 - **Genre:** Narrative / Educational
