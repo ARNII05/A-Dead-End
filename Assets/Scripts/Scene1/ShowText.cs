@@ -1,12 +1,7 @@
 using System.Collections;
-using System.Collections.Generic;
-using System.Text;
 using TMPro;
-using Unity.VisualScripting;
-using UnityEditor.Search;
 using UnityEngine;
 using UnityEngine.SceneManagement;
-using UnityEngine.UIElements;
 
 public class ShowText : MonoBehaviour
 {
